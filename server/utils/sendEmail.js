@@ -9,8 +9,8 @@ const sendViaBrevo = async ({ to, code, name, htmlContent }) => {
   if (!apiKey || !apiKey.trim()) return null;
 
   try {
-    const senderEmail = (process.env.EMAIL_USER || 'nox665reaper@gmail.com').trim();
-    const res = await fetch('https://api.brevo.com/v3/smtp/email', {
+    const senderEmail = (process.env.EMAIL_USER || '').trim();
+    const res = await fetch('', {
       method: 'POST',
       headers: {
         'accept': 'application/json',
