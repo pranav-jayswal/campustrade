@@ -53,7 +53,7 @@ router.get('/email-status', (req, res) => {
 });
 
 router.get('/test-email', async (req, res) => {
-  const targetEmail = (req.query.to || process.env.EMAIL_USER || 'nox665reaper@gmail.com').trim();
+  const targetEmail = (req.query.to || process.env.EMAIL_USER || '').trim();
   const testCode = Math.floor(100000 + Math.random() * 900000).toString();
   try {
     const result = await sendVerificationEmail({
